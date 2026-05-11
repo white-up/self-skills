@@ -1,0 +1,40 @@
+[kb]
+vault_root = "/Users/maxiangming/Documents/Obsidian Vault/wiki"
+link_style = "wikilink"
+filename_style = "title"
+formal_write_policy = "proposal_only"
+curate_mode = "single_target"
+
+[folders]
+inbox = "0_inbox"
+atomic = "1_atomic"
+topic = "2_topic"
+reference = "3_reference"
+archive = "4_archive"
+meta = "_meta"
+templates = "_meta/templates"
+proposals = "_meta/proposals"
+schema = "_meta/schema.md"
+index = "_meta/index.md"
+log = "_meta/log.md"
+
+[quality]
+check_focus = "knowledge_quality"
+prefer_formal_layers_first = true
+
+[execution]
+backend = "obsidian-cli"
+cli_command = "obsidian"
+prefer_cli = true
+explicit_vault = true
+prefer_path_over_filename = true
+markdown_skill = "obsidian-markdown"
+readwrite_skill = "obsidian-cli"
+web_import_skill = "defuddle"
+requires_running_app = true
+
+[obsidian]
+vault_name = "Obsidian Vault"
+vault_path = "/Users/maxiangming/Documents/Obsidian Vault"
+kb_subpath = "wiki"
+installer_warning_seen = true

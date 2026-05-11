@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识读取"
+  short_description: "任务开始前读取知识库"
+  default_prompt: "读取知识库，优先正式知识层，整理与当前任务相关的上下文、冲突和信息缺口，不修改任何知识文件。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识写入"
+  short_description: "只向 inbox 写入新知识输入"
+  default_prompt: "把新的想法、笔记、链接、对话或资料写入 0_inbox，补齐最小元数据，并给出是否需要后续整理或巡检的建议。"

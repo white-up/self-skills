@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Self Test"
+  short_description: "Execute repeatable self-tests and deliver evidence"
+  default_prompt: "Use $ai-self-test to execute repeatable API/data self-tests, collect evidence, and deliver process logs plus a full test report."

@@ -1,0 +1,7 @@
+interface:
+  display_name: "知识巡检"
+  short_description: "检查知识漂移、冲突和缺口"
+  default_prompt: "检查知识库中的过时概念、矛盾结论、缺失链接和定义过薄问题，只输出发现与建议。"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dev Test Orchestrator"
+  short_description: "Orchestrate analysis, fixes, self-test, and gates"
+  default_prompt: "Use $dev-test to orchestrate requirement analysis, smell review, architecture review, TDD fixes, live self-test execution, test-quality-reviewer, quality-gate, and final test delivery."

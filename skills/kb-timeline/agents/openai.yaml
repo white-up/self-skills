@@ -1,0 +1,4 @@
+interface:
+  display_name: "KB Timeline"
+  short_description: "Inspect recent knowledge-base evolution and logs"
+  default_prompt: "Use $kb-timeline to inspect the chronological evolution of the knowledge base, recent ingests, curation runs, checks, and open follow-ups."

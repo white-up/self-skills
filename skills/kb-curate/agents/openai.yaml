@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识整理"
+  short_description: "将 inbox 整理为单目标提案"
+  default_prompt: "把 inbox 内容整理成单一目标模式的正式知识提案，只写提案区，不直接改动正式知识。"

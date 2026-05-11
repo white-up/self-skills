@@ -1,0 +1,4 @@
+interface:
+  display_name: "需求访谈提分"
+  short_description: "多轮访谈补齐高分需求描述"
+  default_prompt: "按照评分标准评估当前需求描述；先判断当前是 interactive 还是 skip-interview 模式；如本地可用 kb-read，先轻量检索知识库，若检索异常、超时、冲突或噪声过大则立即放弃知识库分支，不要阻塞主流程；interactive 模式下按高收益问题追问，skip-interview 模式下不要追问，直接输出未知项清单和结构化需求稿；交付前完成自检，并在需要时衔接 kb-write 与 kb-curate 做知识沉淀。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Database Python Ops"
+  short_description: "Run DB operations with Python"
+  default_prompt: "Use database-cli-ops to manage CSV database profiles and run Python-based CRUD, table-structure, or direct SQL operations for MySQL and OceanBase tenants."
