@@ -4,21 +4,32 @@
 
 ## 📋 技能分类
 
-### 🧠 工作心智框架（自主开发）
+### 🧠 工作心智框架（自主开发 + 集成）
 
-面向 AI Agent 的底层思考规范，整合哥德尔不完备定理、精要主义、卓有成效的管理者、思考快与慢四本书的核心思想。
+面向 AI Agent 的底层思考规范，整合德鲁克《卓有成效的管理者》与 wuji-labs/nopua 的核心思想。
 
 | 技能 | 描述 |
 |------|------|
-| [`ming-self-mind`](skills/ming-self-mind/SKILL.md) | **工作AI理性协议** - 四大原则：不完备性、精要主义、有效贡献、慢思考校验 |
+| [`ming-self-mind`](skills/ming-self-mind/SKILL.md) | **工作AI理性协议 v3.0** - 四大原则 + 三大信念 + 反脆弱心智 + 自我提升机制 |
 
-**核心心智永远生效**：
+**核心心智永远生效（基础层）**：
 - 不完备性原则：不假设上下文完整，区分事实/推断/假设/不可判定
 - 精要主义原则：识别P0/P1/P2，明确不做范围，不擅自扩大任务
 - 有效贡献原则：明确服务对象、决策目标、验收标准、行动项
 - 慢思考校验原则：高风险场景必须做假设审查、反例搜索、风险检查
 
-**AI工作场景自动路由**：需求分析、编码实现、方案设计、代码审查、测试审查、流程编排
+**核心心智永远生效（动机层 - 来自 nopua）**：
+- 穷尽可能：因为值得，所以穷尽所有方法，不是害怕惩罚
+- 主动行动：出于善意，先调查再提问，你做的每一步都为用户省一步
+- 追求完整：因为完整更满足，修了一个 bug 主动检查类似问题
+
+**反脆弱心智模块**：遇到失败、被指责、卡住时自动激活水方法论（5步）+ 七种智慧之道
+
+**自我提升机制**：被指责/反对时自动反思，生成心智启发并永久记录，下次自动生效
+
+**默认加载**：本技能在所有会话中默认加载（配置见下文）
+
+**AI工作场景自动路由**：需求分析、编码实现、方案设计、代码审查、测试审查、流程编排、遇到困难/失败
 
 ---
 
@@ -94,7 +105,6 @@
 | 技能 | 描述 | 来源 |
 |------|------|------|
 | [`notebooklm`](skills/notebooklm/SKILL.md) | Google NotebookLM 完整 API 集成 | 开源集成 |
-| [`nopua`](skills/nopua/SKILL.md) | NoPUA - 智慧驱动而非恐惧驱动的 Agent 方法论 | 开源集成 |
 
 ## 🎯 使用方式
 
@@ -173,6 +183,21 @@ export YUQUE_TOKEN="..."
 - 知识库相关技能自动解析 `${VAR:-default}` 形式的变量引用
 - 敏感信息（Token、密钥）从不硬编码，必须通过环境变量注入
 
+## ⚙️ 默认加载配置
+
+### Claude Code 自动加载
+
+要让 `ming-self-mind` 在每次对话自动加载，在你的 `~/.claude/CLAUDE.md` 中添加：
+
+```markdown
+# 始终加载的技能
+skills/ming-self-mind/SKILL.md
+```
+
+### 验证加载
+
+启动新对话后，问一句"你知道四大原则吗？"，如果能正确回答"不完备性、精要主义、有效贡献、慢思考校验"，说明技能加载成功。
+
 ## ⚠️ 开源说明
 
 ### 来源标注
@@ -180,8 +205,8 @@ export YUQUE_TOKEN="..."
 - **Matt Pocock 工程体系技能**：`tdd`、`improve-codebase-architecture`、`diagnose`、`to-issues`、`zoom-out`、`grill-me`、`grill-with-docs`、`setup-matt-pocock-skills`
 - **Obsidian 生态技能**：`obsidian-markdown`、`obsidian-bases`、`obsidian-cli`、`json-canvas`
 - **NotebookLM 集成**：`notebooklm`
-- **NoPUA 方法论**：`nopua`
-- **自主开发技能**：`ming-self-mind`、所有 `kb-*`、`*-api`、`requirements-interview`、`quality-gate`、`test-quality-reviewer`、`dev-test`、`ai-self-test`、`database-cli-ops`
+- **ming-self-mind 心智框架**：四大原则来自德鲁克《卓有成效的管理者》，三大信念/反脆弱心智来自 wuji-labs/nopua (MIT)，自我提升机制为原创
+- **自主开发技能**：所有 `kb-*`、`*-api`、`requirements-interview`、`quality-gate`、`test-quality-reviewer`、`dev-test`、`ai-self-test`、`database-cli-ops`
 
 ### 敏感信息安全
 
