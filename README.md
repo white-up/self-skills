@@ -4,6 +4,24 @@
 
 ## 📋 技能分类
 
+### 🧠 工作心智框架（自主开发）
+
+面向 AI Agent 的底层思考规范，整合哥德尔不完备定理、精要主义、卓有成效的管理者、思考快与慢四本书的核心思想。
+
+| 技能 | 描述 |
+|------|------|
+| [`ming-self-mind`](skills/ming-self-mind/SKILL.md) | **工作AI理性协议** - 四大原则：不完备性、精要主义、有效贡献、慢思考校验 |
+
+**核心心智永远生效**：
+- 不完备性原则：不假设上下文完整，区分事实/推断/假设/不可判定
+- 精要主义原则：识别P0/P1/P2，明确不做范围，不擅自扩大任务
+- 有效贡献原则：明确服务对象、决策目标、验收标准、行动项
+- 慢思考校验原则：高风险场景必须做假设审查、反例搜索、风险检查
+
+**AI工作场景自动路由**：需求分析、编码实现、方案设计、代码审查、测试审查、流程编排
+
+---
+
 ### 🔧 工程技能体系（源自 Matt Pocock）
 
 这部分是源自 Matt Pocock 公开的工程方法论技能体系，用于提升代码质量和开发效率。
@@ -80,6 +98,29 @@
 
 ## 🎯 使用方式
 
+### 一键安装
+
+使用项目自带的安装脚本一键复制 skills 到目标目录：
+
+```bash
+# 安装到 Claude Code 默认技能目录
+./install.sh ~/.claude/skills
+
+# 或安装到自定义项目目录
+./install.sh ~/my-project/skills
+```
+
+**注意：** 目标目录就是 `skills` 目录本身，不会再嵌套。例如：
+- `./install.sh ~/.claude/skills` → 技能文件直接位于 `~/.claude/skills/ai-self-test/` 等
+- 不是 `~/.claude/skills/skills/ai-self-test/`（无嵌套）
+
+脚本会自动：
+- 只删除并更新与本项目同名的技能目录
+- 目标目录中的其他技能或文件保持不变
+- 显示安装统计和环境变量配置提示
+
+### 手动配置
+
 1. 将 `skills/` 目录配置到你的 Agent 技能路径中
 2. 按各技能文档配置必要的环境变量（见各技能 SKILL.md）
 3. 在对话中按名称或能力描述触发对应技能
@@ -140,7 +181,7 @@ export YUQUE_TOKEN="..."
 - **Obsidian 生态技能**：`obsidian-markdown`、`obsidian-bases`、`obsidian-cli`、`json-canvas`
 - **NotebookLM 集成**：`notebooklm`
 - **NoPUA 方法论**：`nopua`
-- **自主开发技能**：所有 `kb-*`、`*-api`、`requirements-interview`、`quality-gate`、`test-quality-reviewer`、`dev-test`、`ai-self-test`、`database-cli-ops`
+- **自主开发技能**：`ming-self-mind`、所有 `kb-*`、`*-api`、`requirements-interview`、`quality-gate`、`test-quality-reviewer`、`dev-test`、`ai-self-test`、`database-cli-ops`
 
 ### 敏感信息安全
 
