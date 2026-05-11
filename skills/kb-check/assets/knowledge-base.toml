@@ -1,5 +1,9 @@
+# 工具配置模板
+# 使用前请根据你的实际环境修改 vault_root、vault_name、vault_path
+# 或通过环境变量 MING_KB_ROOT、MING_OBSIDIAN_VAULT 自动配置
+
 [kb]
-vault_root = "/Users/maxiangming/Documents/Obsidian Vault/wiki"
+vault_root = "${MING_KB_ROOT:-$HOME/Documents/Obsidian Vault/wiki}"
 link_style = "wikilink"
 filename_style = "title"
 formal_write_policy = "proposal_only"
@@ -34,7 +38,7 @@ web_import_skill = "defuddle"
 requires_running_app = true
 
 [obsidian]
-vault_name = "Obsidian Vault"
-vault_path = "/Users/maxiangming/Documents/Obsidian Vault"
+vault_name = "${MING_OBSIDIAN_VAULT:-Obsidian Vault}"
+vault_path = "${MING_KB_ROOT:-$HOME/Documents/Obsidian Vault}"
 kb_subpath = "wiki"
 installer_warning_seen = true

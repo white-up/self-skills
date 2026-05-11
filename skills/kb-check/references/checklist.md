@@ -18,7 +18,7 @@
 
 在当前项目中，CLI 路径应优先写成：
 
-- `vault="Obsidian Vault"`
+- `vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}"`
 - `path="wiki/..."`
 
 ## 重点问题

@@ -1,0 +1,172 @@
+# Agent Desktop Skills
+
+这是一套面向 AI Agent 的技能集合，包含工程开发、知识管理、支付产品、测试质量等多个领域。
+
+## 📋 技能分类
+
+### 🔧 工程技能体系（源自 Matt Pocock）
+
+这部分是源自 Matt Pocock 公开的工程方法论技能体系，用于提升代码质量和开发效率。
+
+| 技能 | 描述 |
+|------|------|
+| [`setup-matt-pocock-skills`](skills/setup-matt-pocock-skills/SKILL.md) | 初始化工程技能体系配置（issue tracker、triage labels、domain docs） |
+| [`tdd`](skills/tdd/SKILL.md) | 测试驱动开发 - 红-绿-重构循环，垂直切片式开发 |
+| [`improve-codebase-architecture`](skills/improve-codebase-architecture/SKILL.md) | 代码架构改进 - 识别深化机会，降低模块耦合 |
+| [`diagnose`](skills/diagnose/SKILL.md) | 问题诊断 - 系统化的 Bug 定位和修复方法论 |
+| [`to-issues`](skills/to-issues/SKILL.md) | 需求拆分 - 将计划拆分为独立可抓取的垂直切片工单 |
+| [`zoom-out`](skills/zoom-out/SKILL.md) | 全局视角 - 从更高抽象层理解代码结构 |
+| [`grill-me`](skills/grill-me/SKILL.md) | 设计追问 - 对方案进行深度压力测试访谈 |
+| [`grill-with-docs`](skills/grill-with-docs/SKILL.md) | 带领域文档的追问 - 结合项目术语表进行设计评审 |
+
+### 🧠 知识库管理技能（自主开发）
+
+面向个人/团队知识库的全生命周期管理技能。
+
+| 技能 | 描述 |
+|------|------|
+| [`kb-read`](skills/kb-read/SKILL.md) | 知识读取 - 从本地知识库提取任务相关上下文 |
+| [`kb-write`](skills/kb-write/SKILL.md) | 知识写入 - 将新信息沉淀为结构化 inbox 条目 |
+| [`kb-curate`](skills/kb-curate/SKILL.md) | 知识整理 - 将 inbox 内容整理为正式知识提案 |
+| [`kb-check`](skills/kb-check/SKILL.md) | 知识巡检 - 检测过时概念、矛盾结论、孤立条目 |
+| [`kb-timeline`](skills/kb-timeline/SKILL.md) | 知识时间线 - 按时间维度查看知识库演化过程 |
+
+### 📝 Obsidian 生态技能
+
+与 Obsidian 笔记软件深度集成的技能。
+
+| 技能 | 描述 |
+|------|------|
+| [`obsidian-markdown`](skills/obsidian-markdown/SKILL.md) | Obsidian Flavored Markdown 创建与编辑 |
+| [`obsidian-bases`](skills/obsidian-bases/SKILL.md) | Obsidian Bases - 数据库视图、过滤、公式计算 |
+| [`obsidian-cli`](skills/obsidian-cli/SKILL.md) | Obsidian CLI 操作 - 命令行交互、插件开发 |
+| [`json-canvas`](skills/json-canvas/SKILL.md) | JSON Canvas - 创建和编辑可视化画布文件 |
+
+### 💳 支付产品技能（自主开发）
+
+面向支付领域的产品开发和需求管理技能。
+
+| 技能 | 描述 |
+|------|------|
+| [`requirements-interview`](skills/requirements-interview/SKILL.md) | 需求访谈提分 - 多轮访谈完善支付需求文档 |
+| [`tapd-api`](skills/tapd-api/SKILL.md) | TAPD 项目管理 API - 腾讯敏捷研发平台集成 |
+| [`yuque-api`](skills/yuque-api/SKILL.md) | 语雀文档 API - 语雀知识库读取与管理 |
+
+### ✅ 测试质量技能（自主开发）
+
+保障代码和测试质量的门禁与审查技能。
+
+| 技能 | 描述 |
+|------|------|
+| [`quality-gate`](skills/quality-gate/SKILL.md) | 代码质量门禁 - 提交前三阶段检查（规范/测试/敏感信息） |
+| [`test-quality-reviewer`](skills/test-quality-reviewer/SKILL.md) | 单元测试质量审查 - 三层九大准则，杜绝无效内卷 |
+| [`dev-test`](skills/dev-test/SKILL.md) | 开发测试编排总控 - 异味分析、架构审查、真实自测全流程 |
+| [`ai-self-test`](skills/ai-self-test/SKILL.md) | AI 自测闭环 - 接口调用、造数、查库、缺陷沉淀一体化 |
+
+### 🗄️ 数据库操作技能（自主开发）
+
+数据库连接管理和操作技能。
+
+| 技能 | 描述 |
+|------|------|
+| [`database-cli-ops`](skills/database-cli-ops/SKILL.md) | 数据库 CLI 操作 - MySQL、OceanBase 连接与 CRUD |
+
+### 🔗 其他集成技能
+
+| 技能 | 描述 | 来源 |
+|------|------|------|
+| [`notebooklm`](skills/notebooklm/SKILL.md) | Google NotebookLM 完整 API 集成 | 开源集成 |
+| [`nopua`](skills/nopua/SKILL.md) | NoPUA - 智慧驱动而非恐惧驱动的 Agent 方法论 | 开源集成 |
+
+## 🎯 使用方式
+
+1. 将 `skills/` 目录配置到你的 Agent 技能路径中
+2. 按各技能文档配置必要的环境变量（见各技能 SKILL.md）
+3. 在对话中按名称或能力描述触发对应技能
+
+## ⚙️ 环境变量配置
+
+所有涉及个人路径或敏感信息的技能均通过环境变量配置，无硬编码内容。
+
+### 变量清单
+
+| 环境变量 | 作用 | 作者本地示例值 | 默认值 |
+|----------|------|---------------|--------|
+| `MING_KB_ROOT` | 知识库根目录 | `/Users/maxiangming/Documents/Obsidian Vault/wiki` | `$HOME/Documents/Obsidian Vault/wiki` |
+| `MING_OBSIDIAN_VAULT` | Obsidian Vault 名称 | `Obsidian Vault` | `Obsidian Vault` |
+| `MING_MCPORTER_CONFIG` | mcporter 配置文件路径 | `/Users/maxiangming/config/mcporter.json` | `$HOME/.config/mcporter.json` |
+| `MING_TAPD_CREATOR` | TAPD 创建人名称 | `马湘明` | 空 |
+| `TAPD_ACCESS_TOKEN` | TAPD API 认证 Token | - | - |
+| `YUQUE_TOKEN` | 语雀 API 认证 Token | - | - |
+| `P3C_JAR` | P3C 静态检查工具路径 | - | - |
+
+### 配置方式
+
+#### 恢复作者原始配置（一键执行）
+
+```bash
+# Agent Skills 环境变量 - 作者原始配置
+export MING_KB_ROOT="/Users/maxiangming/Documents/Obsidian Vault/wiki"
+export MING_OBSIDIAN_VAULT="Obsidian Vault"
+export MING_MCPORTER_CONFIG="/Users/maxiangming/config/mcporter.json"
+export MING_TAPD_CREATOR="马湘明"
+```
+
+#### 自定义配置
+
+在你的 shell 配置文件（`.zshrc`、`.bashrc` 等）中添加：
+
+```bash
+# Agent Skills 环境变量
+export MING_KB_ROOT="$HOME/Documents/Obsidian Vault/wiki"
+export MING_OBSIDIAN_VAULT="Obsidian Vault"
+export MING_MCPORTER_CONFIG="$HOME/.config/mcporter.json"
+export MING_TAPD_CREATOR="你的名字"
+export TAPD_ACCESS_TOKEN="..."
+export YUQUE_TOKEN="..."
+```
+
+### 变量使用说明
+
+- 所有 `MING_*` 前缀变量均提供优雅降级，未配置时使用默认值
+- 知识库相关技能自动解析 `${VAR:-default}` 形式的变量引用
+- 敏感信息（Token、密钥）从不硬编码，必须通过环境变量注入
+
+## ⚠️ 开源说明
+
+### 来源标注
+
+- **Matt Pocock 工程体系技能**：`tdd`、`improve-codebase-architecture`、`diagnose`、`to-issues`、`zoom-out`、`grill-me`、`grill-with-docs`、`setup-matt-pocock-skills`
+- **Obsidian 生态技能**：`obsidian-markdown`、`obsidian-bases`、`obsidian-cli`、`json-canvas`
+- **NotebookLM 集成**：`notebooklm`
+- **NoPUA 方法论**：`nopua`
+- **自主开发技能**：所有 `kb-*`、`*-api`、`requirements-interview`、`quality-gate`、`test-quality-reviewer`、`dev-test`、`ai-self-test`、`database-cli-ops`
+
+### 敏感信息安全
+
+所有技能均已移除硬编码个人路径，统一使用 `MING_*` 前缀环境变量：
+
+- `MING_KB_ROOT` - 知识库根目录
+- `MING_OBSIDIAN_VAULT` - Obsidian Vault 名称
+- `MING_MCPORTER_CONFIG` - mcporter 配置文件路径
+- `MING_TAPD_CREATOR` - TAPD 创建人名称
+- `TAPD_ACCESS_TOKEN` - TAPD API 认证
+- `YUQUE_TOKEN` - 语雀 API 认证
+- `P3C_JAR` - P3C 检查工具路径
+
+详见 **环境变量配置** 章节。
+
+## 📄 许可证
+
+- Matt Pocock 工程体系技能：遵循其原始开源许可
+- Obsidian 相关技能：遵循 Obsidian 相关项目许可
+- NotebookLM / NoPUA：遵循各自项目许可
+- 自主开发的中文技能：MIT License
+
+## 🤝 贡献
+
+欢迎提交 Issue 或 PR 来完善这些技能。
+
+---
+
+*本项目是一个技能集合仓库，各技能版权归其各自作者所有。*

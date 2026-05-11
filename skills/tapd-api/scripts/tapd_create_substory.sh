@@ -8,7 +8,7 @@
 #   type=tec|biz    - 需求类型，tec=技术需求(默认)，biz=业务需求
 #   owner=处理人    - 处理人昵称
 #   priority=优先级 - High/Middle/Low/Nice To Have
-#   creator=创建人  - 创建人昵称（默认：马湘明）
+#   creator=创建人  - 创建人昵称（默认继承父需求创建人，或通过 MING_TAPD_CREATOR 设置）
 #
 # 其他参数会透传给创建接口，如 custom_field_XX=值
 

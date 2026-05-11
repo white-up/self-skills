@@ -71,7 +71,7 @@ python scripts/apollo_helper.py query --keyword redis --env dev --namespace appl
 也可以直接调用 MCP：
 
 ```bash
-npx mcporter --config /Users/maxiangming/config/mcporter.json call yw-apollo-mcp-server.apollo_search_config vars="agent.agent-front" env='["dev"]' --output json --timeout 60000
+npx mcporter --config "${MING_MCPORTER_CONFIG:-$HOME/.config/mcporter.json}" call yw-apollo-mcp-server.apollo_search_config vars="agent.agent-front" env='["dev"]' --output json --timeout 60000
 ```
 
 Apollo MCP 搜索工具参数：

@@ -6,7 +6,7 @@ metadata:
   spec: agentskills.io/specification
   write-scope: proposal-only
   config-path: assets/knowledge-base.toml
-  default-vault-root: /Users/maxiangming/Documents/Obsidian Vault/wiki
+  default-vault-root: ${MING_KB_ROOT:-$HOME/Documents/Obsidian Vault/wiki}
   backend: obsidian-cli
   companion-skills: obsidian-markdown, defuddle
 ---
@@ -36,9 +36,9 @@ metadata:
 - 优先读取本技能自带的 `assets/knowledge-base.toml`
 - 如果宿主项目提供外部配置，也可以显式覆盖
 - 当前项目默认知识库根目录是：
-  `/Users/maxiangming/Documents/Obsidian Vault/wiki`
-- 当前项目对应的 Obsidian vault 名称是：`Obsidian Vault`
-- 通过 `obsidian-cli` 调用时，应显式使用 `vault="Obsidian Vault"`，并把知识库路径写成 `path="wiki/..."`
+  `${MING_KB_ROOT:-$HOME/Documents/Obsidian Vault/wiki}`
+- 当前项目对应的 Obsidian vault 名称是：`${MING_OBSIDIAN_VAULT:-Obsidian Vault}`
+- 通过 `obsidian-cli` 调用时，应显式使用 `vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}"`，并把知识库路径写成 `path="wiki/..."`
 - 本技能读取 `0_inbox/`，并把产物写入 `_meta/proposals/`
 - 本技能不直接写 `1_atomic/`、`2_topic/`、`3_reference/`
 - 如果迁移到别的 AI 工具或别的仓库，必须先替换默认路径，或由用户明确提供目标知识库路径
@@ -101,10 +101,10 @@ metadata:
 ## 推荐后端命令模式
 
 ```bash
-obsidian vault="Obsidian Vault" read path="wiki/0_inbox/<文件>.md"
-obsidian vault="Obsidian Vault" create path="wiki/_meta/proposals/<run-id>/proposal.md" content="# Curation Proposal\n\n..."
-obsidian vault="Obsidian Vault" create path="wiki/_meta/proposals/<run-id>/candidates/<文件>.md" content="# 标题\n\n..."
-obsidian vault="Obsidian Vault" create path="wiki/_meta/proposals/<run-id>/notes.md" content="..."
+obsidian vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}" read path="wiki/0_inbox/<文件>.md"
+obsidian vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}" create path="wiki/_meta/proposals/<run-id>/proposal.md" content="# Curation Proposal\n\n..."
+obsidian vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}" create path="wiki/_meta/proposals/<run-id>/candidates/<文件>.md" content="# 标题\n\n..."
+obsidian vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}" create path="wiki/_meta/proposals/<run-id>/notes.md" content="..."
 ```
 
 ## 参考

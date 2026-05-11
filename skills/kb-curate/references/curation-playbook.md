@@ -15,14 +15,14 @@
 
 1. 优先读取技能目录自带的 `assets/knowledge-base.toml`，获取知识库根目录和提案目录。
 2. 如果没有配置，再使用用户明确指定路径。
-3. 若仍然没有，再回退到 `/Users/maxiangming/Documents/Obsidian Vault/wiki`。
+3. 若仍然没有，再回退到 `${MING_KB_ROOT:-$HOME/Documents/Obsidian Vault/wiki}`。
 4. 所有产物写入提案目录，不写正式层。
 
 如果已安装并启用 `obsidian-cli`，优先通过 CLI 写入提案目录。
 
 在当前项目中，CLI 应理解为：
 
-- `vault="Obsidian Vault"`
+- `vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}"`
 - `path="wiki/_meta/proposals/..."`
 
 ## 4. 提案目录结构

@@ -2,7 +2,7 @@
 
 ## 默认路径
 
-如果宿主项目没有提供统一配置，可以把 `/Users/maxiangming/Documents/Obsidian Vault/wiki` 视为当前默认知识库根目录。
+如果宿主项目没有提供统一配置，可以把 `${MING_KB_ROOT:-$HOME/Documents/Obsidian Vault/wiki}` 视为当前默认知识库根目录。
 
 ## 推荐配置方式
 
@@ -16,7 +16,7 @@
 
 ```toml
 [kb]
-vault_root = "/Users/maxiangming/Documents/Obsidian Vault/wiki"
+vault_root = "${MING_KB_ROOT:-$HOME/Documents/Obsidian Vault/wiki}"
 
 [folders]
 inbox = "0_inbox"
@@ -31,13 +31,13 @@ meta = "_meta"
 
 在当前项目中，还应额外理解：
 
-- Obsidian vault 名称：`Obsidian Vault`
-- Obsidian vault 根路径：`/Users/maxiangming/Documents/Obsidian Vault`
-- 知识库根目录：`/Users/maxiangming/Documents/Obsidian Vault/wiki`
+- Obsidian vault 名称：`${MING_OBSIDIAN_VAULT:-Obsidian Vault}`
+- Obsidian vault 根路径：`${MING_KB_ROOT:-$HOME/Documents/Obsidian Vault}`
+- 知识库根目录：`${MING_KB_ROOT:-$HOME/Documents/Obsidian Vault/wiki}`
 
 因此 CLI 调用应使用：
 
-- `vault="Obsidian Vault"`
+- `vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}"`
 - `path="wiki/..."`
 
 ## 目录约定

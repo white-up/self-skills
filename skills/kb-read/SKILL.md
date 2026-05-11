@@ -6,7 +6,7 @@ metadata:
   spec: agentskills.io/specification
   write-scope: read-only
   config-path: assets/knowledge-base.toml
-  default-vault-root: /Users/maxiangming/Documents/Obsidian Vault/wiki
+  default-vault-root: ${MING_KB_ROOT:-$HOME/Documents/Obsidian Vault/wiki}
   backend: obsidian-cli
   companion-skills: obsidian-markdown
 ---
@@ -33,9 +33,9 @@ metadata:
 - 优先读取本技能自带的 `assets/knowledge-base.toml`
 - 如果宿主项目提供外部配置，也可以显式覆盖
 - 当前项目默认知识库根目录是：
-  `/Users/maxiangming/Documents/Obsidian Vault/wiki`
-- 当前项目对应的 Obsidian vault 名称是：`Obsidian Vault`
-- 通过 `obsidian-cli` 调用时，应显式使用 `vault="Obsidian Vault"`，并把知识库路径写成 `path="wiki/..."`
+  `${MING_KB_ROOT:-$HOME/Documents/Obsidian Vault/wiki}`
+- 当前项目对应的 Obsidian vault 名称是：`${MING_OBSIDIAN_VAULT:-Obsidian Vault}`
+- 通过 `obsidian-cli` 调用时，应显式使用 `vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}"`，并把知识库路径写成 `path="wiki/..."`
 - 如果迁移到别的 AI 工具或别的仓库，必须先替换这个路径，或让用户在任务里明确给出新的知识库根目录
 - 本技能默认围绕以下目录操作：
   - `0_inbox/`
@@ -108,12 +108,12 @@ metadata:
 ## 推荐后端命令模式
 
 ```bash
-obsidian vault="Obsidian Vault" search query="<关键词>"
-obsidian vault="Obsidian Vault" read path="wiki/1_atomic/<文件>.md"
-obsidian vault="Obsidian Vault" links path="wiki/2_topic/<文件>.md"
-obsidian vault="Obsidian Vault" backlinks path="wiki/1_atomic/<文件>.md"
-obsidian vault="Obsidian Vault" unresolved
-obsidian vault="Obsidian Vault" orphans
+obsidian vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}" search query="<关键词>"
+obsidian vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}" read path="wiki/1_atomic/<文件>.md"
+obsidian vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}" links path="wiki/2_topic/<文件>.md"
+obsidian vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}" backlinks path="wiki/1_atomic/<文件>.md"
+obsidian vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}" unresolved
+obsidian vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}" orphans
 ```
 
 ## 参考

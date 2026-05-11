@@ -61,7 +61,7 @@ Apollo 应用 ID 通常遵循以下命名规范：
 
 3. **全局搜索 Apollo 配置**：
    ```bash
-   npx mcporter --config /Users/maxiangming/config/mcporter.json call yw-apollo-mcp-server.apollo_search_config vars="关键词" env='["dev"]' --output json --timeout 60000
+   npx mcporter --config "${MING_MCPORTER_CONFIG:-$HOME/.config/mcporter.json}" call yw-apollo-mcp-server.apollo_search_config vars="关键词" env='["dev"]' --output json --timeout 60000
    ```
 
 ## 项目配置文件模板

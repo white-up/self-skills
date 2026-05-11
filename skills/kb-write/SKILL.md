@@ -6,7 +6,7 @@ metadata:
   spec: agentskills.io/specification
   write-scope: inbox-only
   config-path: assets/knowledge-base.toml
-  default-vault-root: /Users/maxiangming/Documents/Obsidian Vault/wiki
+  default-vault-root: ${MING_KB_ROOT:-$HOME/Documents/Obsidian Vault/wiki}
   backend: obsidian-cli
   companion-skills: obsidian-markdown, defuddle
 ---
@@ -30,9 +30,9 @@ metadata:
 - 优先读取本技能自带的 `assets/knowledge-base.toml`
 - 如果宿主项目提供外部配置，也可以显式覆盖
 - 当前项目默认知识库根目录是：
-  `/Users/maxiangming/Documents/Obsidian Vault/wiki`
-- 当前项目对应的 Obsidian vault 名称是：`Obsidian Vault`
-- 通过 `obsidian-cli` 调用时，应显式使用 `vault="Obsidian Vault"`，并把知识库路径写成 `path="wiki/..."`
+  `${MING_KB_ROOT:-$HOME/Documents/Obsidian Vault/wiki}`
+- 当前项目对应的 Obsidian vault 名称是：`${MING_OBSIDIAN_VAULT:-Obsidian Vault}`
+- 通过 `obsidian-cli` 调用时，应显式使用 `vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}"`，并把知识库路径写成 `path="wiki/..."`
 - 本技能只允许在知识库根目录下的 `0_inbox/` 操作
 - 如果知识库中存在 `_meta/log.md`，应把它视为推荐维护的时间线日志文件，而不是正式知识正文
 - 如果迁移到别的 AI 工具或别的仓库，必须先替换默认路径，或由用户明确提供目标知识库路径
@@ -119,9 +119,9 @@ metadata:
 
 ```bash
 defuddle parse "<url>" --md
-obsidian vault="Obsidian Vault" create path="wiki/0_inbox/<标题>.md" content="# 标题\n\n..."
-obsidian vault="Obsidian Vault" append path="wiki/0_inbox/<标题>.md" content="\n## Content\n..."
-obsidian vault="Obsidian Vault" property:set path="wiki/0_inbox/<标题>.md" name=tags value="..."
+obsidian vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}" create path="wiki/0_inbox/<标题>.md" content="# 标题\n\n..."
+obsidian vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}" append path="wiki/0_inbox/<标题>.md" content="\n## Content\n..."
+obsidian vault="${MING_OBSIDIAN_VAULT:-Obsidian Vault}" property:set path="wiki/0_inbox/<标题>.md" name=tags value="..."
 ```
 
 ## 参考

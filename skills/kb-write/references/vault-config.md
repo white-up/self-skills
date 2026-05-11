@@ -9,7 +9,7 @@
 1. 优先读取宿主项目已有配置。
 2. 如果配置里已定义知识库根目录，就使用该目录。
 3. 如果没有配置，再使用用户明确给出的路径。
-4. 如果仍然没有，再回退到 `/Users/maxiangming/Documents/Obsidian Vault/wiki`。
+4. 如果仍然没有，再回退到 `${MING_KB_ROOT:-$HOME/Documents/Obsidian Vault/wiki}`。
 
 ## 推荐配置示例
 
@@ -21,7 +21,7 @@
 
 ```toml
 [kb]
-vault_root = "/Users/maxiangming/Documents/Obsidian Vault/wiki"
+vault_root = "${MING_KB_ROOT:-$HOME/Documents/Obsidian Vault/wiki}"
 
 [folders]
 inbox = "0_inbox"
@@ -29,7 +29,7 @@ inbox = "0_inbox"
 
 当前项目额外存在一层映射：
 
-- Obsidian vault：`Obsidian Vault`
+- Obsidian vault：`${MING_OBSIDIAN_VAULT:-Obsidian Vault}`
 - 知识库子目录：`wiki/`
 
 因此通过 CLI 写入 inbox 时，实际目标路径应为：

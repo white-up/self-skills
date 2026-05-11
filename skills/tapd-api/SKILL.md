@@ -216,7 +216,7 @@ path=父需求path::NEW_ID: # TAPD 会自动替换 NEW_ID 为实际生成的ID
 ./tapd_api.sh POST /stories \
   "workspace_id=48200023" \
   "name=子需求名称" \
-  "creator=马湘明" \
+  "creator=${MING_TAPD_CREATOR:-}" \
   "parent_id=1148200023001080702" \
   "ancestor_id=1148200023001080702" \
   "level=1" \
